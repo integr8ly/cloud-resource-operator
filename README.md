@@ -35,10 +35,10 @@ Prerequisites:
 commits
 - [OPM](https://docs.openshift.com/container-platform/4.11/cli_reference/opm-cli.html)
 
-Ensure you are running at least `Go 1.25`.
+Ensure you are running at least `Go 1.26`.
 ```shell script
 $ go version
-go version go1.25 linux/amd64
+go version go1.26 linux/amd64
 ```
 
 If not, ensure Go Modules are enabled.
