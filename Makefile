@@ -64,7 +64,7 @@ endef
 
 # If the _correct_ version of operator-sdk is on the path, use that (faster);
 # otherwise use it through "go run" (slower but will always work and will use correct version)
-OPERATOR_SDK_VERSION=1.42.0
+OPERATOR_SDK_VERSION=1.42.3
 ifeq ($(shell operator-sdk version 2> /dev/null | sed -e 's/", .*/"/' -e 's/.* //'), "v$(OPERATOR_SDK_VERSION)")
 	OPERATOR_SDK ?= operator-sdk
 else
